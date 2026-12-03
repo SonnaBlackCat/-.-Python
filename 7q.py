@@ -1,6 +1,5 @@
 from abc import ABC, abstractmethod
 
-
 class Transport(ABC):
     def __init__(self, name, speed, capacity):
         self.name = name         
